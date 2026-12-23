@@ -2,6 +2,8 @@
 
 Victorian DA CUNHA – 23/12/2026
 
+Dépôt GitHub, avec les captures des résultats : https://github.com/vict00/cassandra-shoutter
+
 ## II. Prise en main
 
 Le CREATE TABLE de `users` est dans `schema.cql`.
